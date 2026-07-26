@@ -1,0 +1,1 @@
+import {ApplicationForm} from "@/components/ApplicationForm";export default function NewApplication(){return <><div className="page-title"><div><h1>Add an application</h1><p className="muted">Capture the details while they are fresh.</p></div></div><ApplicationForm/></>}

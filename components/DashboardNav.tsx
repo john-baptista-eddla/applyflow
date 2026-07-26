@@ -1,0 +1,2 @@
+import Link from "next/link";import {createClient} from "@/supabase/server";import {redirect} from "next/navigation";
+export async function DashboardNav(){async function signOut(){"use server";const supabase=await createClient();await supabase.auth.signOut();redirect("/")}return <aside className="sidebar"><Link href="/dashboard">Overview</Link><Link href="/dashboard/applications/new">Add application</Link><Link href="/dashboard/analytics">Analytics</Link><form action={signOut}><button className="button danger" style={{marginTop:18}}>Sign out</button></form></aside>}

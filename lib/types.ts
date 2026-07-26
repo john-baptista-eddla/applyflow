@@ -1,0 +1,1 @@
+export type Status="Saved"|"Applied"|"Interview"|"Offer"|"Rejected";export type Application={id:string;user_id:string;company:string;role:string;status:Status;location:string|null;job_url:string|null;applied_at:string|null;next_action_at:string|null;salary_min:number|null;salary_max:number|null;notes:string|null;created_at:string};
